@@ -17,7 +17,7 @@
 - [ ] send Vicky Google Earth engine biophysical data
 - [ ] conduct brief lit review of stunting in Niger 
 - [ ] look at FEWS NET price data
-- [ ] look at regreening data
+- [X] look at regreening data
 - [ ] bring Laura and Vicky brownies
 - [ ] bring Kyla milk-free desserts
 
