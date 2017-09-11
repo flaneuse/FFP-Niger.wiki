@@ -20,6 +20,7 @@
 - [X] look at regreening data
 - [ ] bring Laura and Vicky brownies
 - [ ] bring Kyla milk-free desserts
+- [ ] clean up lat/lon coords for villages
 
 ## Laura's Tasks
 - [ ] Calculate baseline water access stats
