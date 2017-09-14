@@ -1,3 +1,5 @@
+based on [WHO/JMP classification](http://www.who.int/water_sanitation_health/monitoring/oms_brochure_core_questionsfinal24608.pdf)
+
 ### Coding categories for **improved water**.
 
 | Qnum | Type                | Details                                                                            | Code | Classification |
@@ -27,7 +29,7 @@
 | F11  | Flush Toilet/Manual Flushing Connected | to a septic tank                   | 12   | Improved       |
 | F11  | Flush Toilet/Manual Flushing Connected | to a cesspit                       | 13   | Improved       |
 | F11  | Flush Toilet/Manual Flushing Connected | to something else                  | 14   | Unimproved       |
-| F11  | Flush Toilet/Manual Flushing Connected | don't know where                   | 15   | Unimproved       |
+| F11  | Flush Toilet/Manual Flushing Connected | don't know where                   | 15   | Improved       |
 | F11  | Cesspit                                | Improved cesspits self-ventilated  | 21   | Improved       |
 | F11  | Cesspit                                | cesspits with slab                 | 22   | Improved       |
 | F11  | Cesspit                                | cesspits without slabs / open hole | 23   | Unimproved     |
