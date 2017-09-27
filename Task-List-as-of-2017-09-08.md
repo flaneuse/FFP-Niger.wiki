@@ -23,8 +23,8 @@
 - [ ] clean up lat/lon coords for villages
 
 ## Laura's Tasks
-- [ ] Calculate baseline water access stats
-- [ ] Run DHS regressions on WASH contributions to stunting
+- [x] Calculate baseline water access stats
+- [x] Run DHS regressions on WASH contributions to stunting
 
 ## T/L Tasks
 - [ ] Look into LSMS poverty estimations and other vulnerability metrics
