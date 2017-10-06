@@ -1,6 +1,6 @@
 ### All of Niger  
 
-| Stunting (zscore)                                                         | Stunting   | Stunting   | Stunting   | Stunting   |
+| Stunting (zscore)                                                         | Stunting Model1   | Stunting Model2  | Stunting Model3  | Stunting  Model4 |
 |---------------------------------------------------------------------------|------------|------------|------------|------------|
 |                                                                           |            |            |            |            |
 | Height/Age standard deviation                                             | 0.259***   | 0.260***   | 0.254***   | 0.257***   |
@@ -151,7 +151,7 @@
 
 
 ### Zinder Only
-| Stunting (zscore)                                                         | Stunting   | Stunting     | Stunting   | Stunting   | Stunting   |
+| Stunting (zscore)                                                         | Stunting Model1  | Stunting Model2    | Stunting  Model3 | Stunting Model4  | Stunting Model5  |
 |---------------------------------------------------------------------------|------------|--------------|------------|------------|------------|
 |                                                                           |            |              |            |            |            |
 | Height/Age standard deviation                                             | 0.235**    | 0.241**      | 0.236**    | 0.175**    | 0.221**    |
